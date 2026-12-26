@@ -51,16 +51,16 @@ The source script, desktop entry, package metadata and icon are available in thi
 
 ## Sample images
 
-Two top-view renderings of Nuclide Valley are provided for demonstration and teaching:
+Two top-view renderings of Nuclide Valley are provided in the [Sample Images](Sample%20Images/) folder for demonstration and teaching:
 
 | Image | Resolution | Download |
 |---|---:|---|
-| Nuclide Valley — top view | 2048 × 923 | [nuclide_valley_top.webp](nuclide_valley_top.webp?raw=true) |
-| Nuclide Valley — top view, 32K source preview | 2048 × 923 | [nuclide_valley_top_32k_preview.webp](nuclide_valley_top_32k_preview.webp?raw=true) |
+| Nuclide Valley — top view | 2048 × 923 | [nuclide_valley_top.webp](Sample%20Images/nuclide_valley_top.webp?raw=true) |
+| Nuclide Valley — top view, 32K source preview | 2048 × 923 | [nuclide_valley_top_32k_preview.webp](Sample%20Images/nuclide_valley_top_32k_preview.webp?raw=true) |
 
 Both are the WebP files supplied for publication, preserved without re-encoding. The second file is a preview identified by its original 32K filename; it is **not** the full-resolution 32K render.
 
-![Nuclide Valley top view](nuclide_valley_top.webp)
+![Nuclide Valley top view](Sample%20Images/nuclide_valley_top.webp)
 
 ## Português
 
