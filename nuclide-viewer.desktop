@@ -1,0 +1,12 @@
+[Desktop Entry]
+Type=Application
+Name=Nuclide Viewer
+Comment=Visualizador de imagens grandes com pan e zoom
+Exec=nuclide-viewer %f
+TryExec=nuclide-viewer
+Icon=nuclide-viewer
+Terminal=false
+Categories=Graphics;Viewer;
+MimeType=image/png;image/jpeg;image/tiff;image/webp;image/bmp;image/gif;
+StartupNotify=false
+StartupWMClass=Nuclideviewer

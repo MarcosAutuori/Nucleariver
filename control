@@ -1,0 +1,10 @@
+Package: nuclide-viewer
+Version: 1.1.1
+Section: graphics
+Priority: optional
+Architecture: all
+Depends: python3, python3-tk, python3-pil, python3-pil.imagetk, libvips-tools, hicolor-icon-theme
+Maintainer: Nuclide Viewer <local@example.invalid>
+Description: Minimal tiled image viewer for Nuclide Valley
+ Fullscreen viewer for large images with left-button pan and middle-button
+ zoom. Includes a desktop launcher and a command-line entry point.
