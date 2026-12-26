@@ -51,16 +51,14 @@ The source script, desktop entry, package metadata and icon are available in thi
 
 ## Sample images
 
-Two top-view renderings of Nuclide Valley are provided in the [Sample Images](Sample%20Images/) folder for demonstration and teaching:
+The original Nuclide Valley PNG renderings are available without re-encoding as release assets, indexed in the [Sample Images](https://github.com/MarcosAutuori/Nucleariver/tree/main/Sample%20Images) folder.
 
-| Image | Resolution | Download |
-|---|---:|---|
-| Nuclide Valley — top view | 2048 × 923 | [nuclide_valley_top.webp](Sample%20Images/nuclide_valley_top.webp?raw=true) |
-| Nuclide Valley — top view, 32K source preview | 2048 × 923 | [nuclide_valley_top_32k_preview.webp](Sample%20Images/nuclide_valley_top_32k_preview.webp?raw=true) |
+| Image | Resolution | File size | Download |
+|---|---:|---:|---|
+| Nuclide Valley — top view | 15,360 × 6,925 | 48.5 MB | [nuclide_valley_top.png](https://github.com/MarcosAutuori/Nucleariver/releases/download/01/nuclide_valley_top.png) |
+| Nuclide Valley — 32K top view | 30,720 × 13,850 | 195 MB | [nuclide_valley_top_32k.png](https://github.com/MarcosAutuori/Nucleariver/releases/download/01/nuclide_valley_top_32k.png) |
 
-Both are the WebP files supplied for publication, preserved without re-encoding. The second file is a preview identified by its original 32K filename; it is **not** the full-resolution 32K render.
-
-![Nuclide Valley top view](Sample%20Images/nuclide_valley_top.webp)
+The PNGs are supplied separately from the installer. Because of their size they are stored under Release 01, rather than as regular Git files.
 
 ## Português
 
