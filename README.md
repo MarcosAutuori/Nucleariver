@@ -47,7 +47,20 @@ If no filename is provided, a file selection dialog opens.
 - First opening of a large image may take time and require substantial temporary and cache disk space. Later openings reuse the cache.
 - Includes a custom desktop icon and corrected GNOME window class association.
 
-The source script, desktop entry, package metadata and icon are available in this repository. The viewer does not include the Nuclide Valley image or nuclear data, and does not perform nuclear-data calculations.
+The source script, desktop entry, package metadata and icon are available in this repository. The viewer does not bundle nuclear data or perform nuclear-data calculations. Two sample images are available separately in this repository.
+
+## Sample images
+
+Two top-view renderings of Nuclide Valley are provided for demonstration and teaching:
+
+| Image | Resolution | Download |
+|---|---:|---|
+| Nuclide Valley — top view | 2048 × 923 | [nuclide_valley_top.webp](nuclide_valley_top.webp?raw=true) |
+| Nuclide Valley — top view, 32K source preview | 2048 × 923 | [nuclide_valley_top_32k_preview.webp](nuclide_valley_top_32k_preview.webp?raw=true) |
+
+Both are the WebP files supplied for publication, preserved without re-encoding. The second file is a preview identified by its original 32K filename; it is **not** the full-resolution 32K render.
+
+![Nuclide Valley top view](nuclide_valley_top.webp)
 
 ## Português
 
